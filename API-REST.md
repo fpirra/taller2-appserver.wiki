@@ -4,7 +4,7 @@
 
 Respuestas:
 
-201 Archivo de audio en base64, 401 Token invalido, 404 No existe el recurso solicitado, 500 Unexpected error
+201 Archivo de audio en base64, 400 Incumplimiento de precondiciones (parámetros faltantes), 401 Token invalido, 404 No existe el recurso solicitado, 500 Unexpected error
 
 Esquema de respuesta:
 
@@ -38,7 +38,7 @@ Esquema de respuesta:
 
 Respuestas:
 
-201 Baja correcta, 401 Token invalido, 404 No existe el recurso solicitado, 500 Unexpected error
+201 Baja correcta, 400 Incumplimiento de precondiciones (parámetros faltantes), 401 Token invalido, 404 No existe el recurso solicitado, 500 Unexpected error
 
 Esquema de respuesta:
 
