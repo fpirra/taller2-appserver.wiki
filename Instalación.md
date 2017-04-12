@@ -1,6 +1,4 @@
-# Instalación
-
-## Dependencias
+# Dependencias
 
 ### Instalacion MongoDB comunidad
 
@@ -84,7 +82,7 @@ Luego ejecutar:
 
 Para tener instalado en el sistema, las librerias de Json
 
-## Compilar y correr el server
+# Compilar y correr el server
 
 Crear el directorio `build`, en la carpeta raiz del proyecto
 
