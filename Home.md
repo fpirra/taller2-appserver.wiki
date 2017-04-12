@@ -1,1 +1,8 @@
 # Bienvenido a la WIKI del APPserver
+
+### Para saber los pasos de instalación, y sus dependencias: [Instalación](https://github.com/shizus/taller2-appserver/wiki/Instalaci%C3%B3n)
+
+### Para poder utilizar los servicios brindados por el servidor: [API/REST](https://github.com/shizus/taller2-appserver/wiki/API-REST)
+
+
+
