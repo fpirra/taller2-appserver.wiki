@@ -38,7 +38,7 @@ Esquema de respuesta:
 
 Respuestas:
 
-204 Baja correcta, 401 Token invalido, 404 No existe el recurso solicitado, 500 Unexpected error
+201 Baja correcta, 401 Token invalido, 404 No existe el recurso solicitado, 500 Unexpected error
 
 Esquema de respuesta:
 
