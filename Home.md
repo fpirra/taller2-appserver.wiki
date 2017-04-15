@@ -6,5 +6,7 @@
 
 ### Generar el reporte de cubrimiento de codigo: [Code-Coverage](https://github.com/shizus/taller2-appserver/wiki/Code-coverage)
 
+### Uso de tests: [Testing](https://github.com/shizus/taller2-appserver/wiki/Testing-con-Google-Test)
+
 
 
