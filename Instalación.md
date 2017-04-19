@@ -72,6 +72,8 @@ Bajar el repositorio oficial
 
 Luego ejecutar:
 
+> cd jsoncpp 
+
 > mkdir build 
 
 > cd build 
@@ -105,3 +107,11 @@ Por ultimo, compilar usando `make`:
 > ./Server `<puerto>`
 
 
+#### Errores y soluciones
+
+Si al ejecutar el servidor sale un error del tipo: " error while loading shared libraries: libmongocxx ... "
+Y ya instalaron de forma correcta el mongocxx, el problema esta en el path de las librerias. De modo que se debe ejecutar:
+
+> export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/usuario/programas/mongo-cxx-driver/
+
+Suponiendo que " /home/usuario/programas/mongo-cxx-driver/ " es la ruta donde bajamos el mongocxx.
