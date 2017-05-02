@@ -4,7 +4,7 @@
 
 Respuestas:
 
-201 Archivo de audio en base64, 400 Incumplimiento de precondiciones (parámetros faltantes), 401 Token invalido, 404 No existe el recurso solicitado, 500 Unexpected error
+201 link al binario para reproducir en streaming, 400 Incumplimiento de precondiciones (parámetros faltantes), 401 Token invalido, 404 No existe el recurso solicitado, 500 Unexpected error
 
 Esquema de respuesta:
 
