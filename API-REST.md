@@ -17,7 +17,7 @@ Esquema de respuesta:
 
 # Agregar/modificar canción (si existe el archivo, lo sobreescribe):
 
->  "PUT", "appsvr/song", (header: Authorization, parametros: id_song, song_file)
+>  "PUT", "appsvr/song", (header: Authorization, parametros: id_song, body: song_file)
 
 Respuestas:
 
