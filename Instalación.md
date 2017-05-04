@@ -56,6 +56,8 @@ Luego el driver para C++:
 
 > cd mongo-cxx-driver/build
 
+Instalar g++. En las distribuciones similares a Debian con el comando `sudo apt-get install g++` debería ser suficiente
+
 > cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local ..
 
 > sudo make EP_mnmlstc_core
