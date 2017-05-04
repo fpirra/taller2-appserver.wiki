@@ -56,7 +56,7 @@ Luego el driver para C++:
 
 > cd mongo-cxx-driver/build
 
-Instalar g++. En las distribuciones similares a Debian con el comando `sudo apt-get install g++` debería ser suficiente
+Instalar g++. En las distribuciones similares a Debian con el comando `sudo apt-get install g++` debería ser suficiente. Con `which g++` averiguan donde instaló el g++ y con el comando `export CXX=<path>`donde <path> es el path que devolvió el comando which, le dicen a cmake donde está el compilador de C++ que necesita correr.
 
 > cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local ..
 
