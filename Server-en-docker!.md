@@ -14,5 +14,5 @@ Construir la imagen Docker
 
 Luego, ejecutar la imagen con:
 
-> sudo docker run <id_imagen>
+> sudo docker run -p 9900:9900 <id_imagen>
 
