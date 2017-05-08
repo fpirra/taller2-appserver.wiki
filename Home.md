@@ -1,6 +1,6 @@
 # Bienvenido a la WIKI del APPserver
 
-### Utilizar el servidor con Docker, para evitar instalaciones:[Server en Docker!](https://github.com/shizus/taller2-appserver/wiki/Server-en-docker!)
+### Utilizar el servidor con Docker, para evitar instalaciones: [Server en Docker!](https://github.com/shizus/taller2-appserver/wiki/Server-en-docker!)
 
 ### Instalar dependencias y compilar el servidor localmente: [Instalación](https://github.com/shizus/taller2-appserver/wiki/Instalaci%C3%B3n)
 
