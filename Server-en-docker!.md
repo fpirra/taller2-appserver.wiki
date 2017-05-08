@@ -16,3 +16,7 @@ Luego, ejecutar la imagen con:
 
 > sudo docker run -p 9900:9900 <id_imagen>
 
+Para verificar que este todo corriendo correctamente, ingresar en la pagina:
+
+> localhost:9900
+
