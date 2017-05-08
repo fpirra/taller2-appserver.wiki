@@ -1,10 +1,12 @@
 # Bienvenido a la WIKI del APPserver
 
-### Para saber los pasos de instalación, y sus dependencias: [Instalación](https://github.com/shizus/taller2-appserver/wiki/Instalaci%C3%B3n)
+### Utilizar el servidor con Docker, para evitar instalaciones:[Server en Docker!](https://github.com/shizus/taller2-appserver/wiki/Server-en-docker!)
 
-### Para poder utilizar los servicios brindados por el servidor: [API/REST](https://github.com/shizus/taller2-appserver/wiki/API-REST)
+### Instalar dependencias y compilar el servidor localmente: [Instalación](https://github.com/shizus/taller2-appserver/wiki/Instalaci%C3%B3n)
 
-### Generar el reporte de cubrimiento de codigo: [Code-Coverage](https://github.com/shizus/taller2-appserver/wiki/Code-coverage)
+### Servicios brindados y protocolo de uso del server: [API/REST](https://github.com/shizus/taller2-appserver/wiki/API-REST)
+
+### Generar el reporte de cubrimiento de código: [Code-Coverage](https://github.com/shizus/taller2-appserver/wiki/Code-coverage)
 
 ### Uso de tests: [Testing](https://github.com/shizus/taller2-appserver/wiki/Testing-con-Google-Test)
 
