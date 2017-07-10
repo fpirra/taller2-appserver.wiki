@@ -2,7 +2,7 @@
 
 Descargar el repositorio completo
 
-> sudo git clone https://github.com/shizus/taller2-appserver.git
+> sudo git clone https://github.com/fpirra/taller2-appserver.git
 
 Dirigirse a la carpeta root del proyecto
 
