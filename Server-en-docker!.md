@@ -20,3 +20,5 @@ Para verificar que este todo corriendo correctamente, ingresar en la pagina:
 
 > localhost:9900
 
+Extra: Para ejecutar por puerto 80, pero que internamente utiliza el 9900, podria darse el caso en que usemos AWS, podemos ejecutar sudo docker run -p 80:9900 <id_imagen>
+
